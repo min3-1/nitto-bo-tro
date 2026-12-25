@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tổng hợp trợ từ Unit 1–9 (Nitto)</title>
+<style>
+:root{--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--bg:#f7f8fb;--card:#fff;--ok:#16a34a;--okbg:#dcfce7;--ng:#dc2626;--ngbg:#fee2e2;--warn:#b45309;--warnbg:#fff7ed}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+header.hero{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:36px 20px 28px;text-align:center}
+.hero h1{margin:0 0 6px;font-size:1.7rem}
+.hero p{margin:0;opacity:.9}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;padding:8px 12px;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+nav a{display:inline-block;margin:2px 4px;padding:5px 12px;border-radius:999px;font-size:.88rem;text-decoration:none;color:#fff;font-weight:600}
+main{max-width:980px;margin:0 auto;padding:20px 14px 60px}
+section{background:var(--card);border-radius:14px;margin:22px 0;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden;scroll-margin-top:60px}
+section>.hd{padding:14px 20px;color:#fff;font-size:1.25rem;font-weight:700}
+section>.bd{padding:6px 20px 20px}
+h3{margin:22px 0 8px;font-size:1.08rem;padding-left:10px;border-left:4px solid var(--c)}
+h3.ex-title{background:var(--cl);border-left:none;padding:8px 12px;border-radius:8px;color:var(--c)}
+.p0{--c:#475569;--cl:#f1f5f9}.p1{--c:#2563eb;--cl:#eff6ff}.p2{--c:#059669;--cl:#ecfdf5}.p3{--c:#7c3aed;--cl:#f5f3ff}
+.p4{--c:#ea580c;--cl:#fff7ed}.p5{--c:#db2777;--cl:#fdf2f8}.p6{--c:#0891b2;--cl:#ecfeff}.p7{--c:#334155;--cl:#f8fafc}
+section>.hd{background:var(--c)} nav a.p0,nav a.p1,nav a.p2,nav a.p3,nav a.p4,nav a.p5,nav a.p6,nav a.p7{background:var(--c)}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--cl);color:var(--c);font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even) td{background:#fafafa}
+.warn{background:var(--warnbg);border-left:4px solid #f59e0b;border-radius:8px;padding:10px 14px;margin:12px 0;color:#7c2d12}
+.warn b{color:#9a3412}
+.tip{background:var(--cl);border-radius:8px;padding:10px 14px;margin:12px 0}
+.hl{color:var(--c);font-weight:700}
+.jp{font-size:1.05em}
+ul,ol{padding-left:22px}
+/* exercises */
+.ex{background:var(--cl);border-radius:10px;padding:12px;margin:10px 0 18px}
+.ext td{background:#fff!important}
+.ext td.n{width:34px;color:var(--muted);text-align:center}
+.ext td.given{font-weight:700;white-space:nowrap}
+.ext input{width:100%;min-width:90px;padding:6px 8px;border:1.5px solid #cbd5e1;border-radius:6px;font-size:1rem;font-family:inherit}
+.ext input:focus,.fill input:focus{outline:none;border-color:var(--c);box-shadow:0 0 0 3px var(--cl)}
+.fill{margin:0;padding-left:24px}
+.fill li{margin:10px 0;background:#fff;padding:8px 10px;border-radius:8px}
+.fill input.w{width:150px;margin:0 4px;padding:5px 8px;border:1.5px solid #cbd5e1;border-radius:6px;font-size:1rem;font-family:inherit}
+#ex6a .fill input.w{width:260px}
+input.ok{border-color:var(--ok)!important;background:var(--okbg)}
+input.ng{border-color:var(--ng)!important;background:var(--ngbg)}
+.key{display:none;font-size:.85rem;color:var(--ok);font-weight:700;margin-left:4px}
+.ex.showkey .key{display:inline-block}
+.ext .key{display:none}.ex.showkey .ext .key{display:block}
+.tag{display:inline-block;font-size:.75rem;background:var(--c);color:#fff;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.btns button,.opt{font-family:inherit;font-size:.92rem;border:none;border-radius:8px;padding:7px 14px;cursor:pointer;font-weight:600}
+.check{background:var(--c);color:#fff}.show{background:#fff;color:var(--c);border:1.5px solid var(--c)!important}.reset{background:#e5e7eb;color:#374151}
+.opts{display:inline-flex;gap:6px;margin:0 6px}
+.opt{background:#fff;border:1.5px solid #cbd5e1!important;padding:4px 12px}
+.opt.ok{background:var(--okbg);border-color:var(--ok)!important;color:var(--ok)}
+.opt.ng{background:var(--ngbg);border-color:var(--ng)!important;color:var(--ng)}
+.score{font-weight:700;color:var(--c);align-self:center}
+.steps li{margin:4px 0}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+@media print{nav,.btns{display:none}section{box-shadow:none;break-inside:auto}body{background:#fff}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}section>.hd,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media (max-width:600px){body{font-size:15px}.hero h1{font-size:1.35rem}section>.bd{padding:4px 12px 16px}th,td{padding:6px 7px}.fill input.w,#ex6a .fill input.w{width:100%;margin:6px 0}}
+.fill input.w.s{width:70px;text-align:center}
+.u{display:inline-block;font-size:.72rem;background:#e5e7eb;color:#374151;border-radius:6px;padding:0 6px;margin-left:4px;vertical-align:middle;font-weight:600}
+.p8{--c:#b91c1c;--cl:#fef2f2}
+section>.hd{background:var(--c)} nav a.p8{background:var(--c)}
+</style>
+
+</head>
+<body>
+<header class="hero">
+  <h1>Tổng hợp cách dùng trợ từ (助詞) Unit 1–9</h1>
+  <p>Tài liệu ôn tập lớp Nitto Basic · Giáo trình NEJ Vol.1 (Unit 1–9) · NiX Education</p>
+</header>
+<nav><a class="p0" href="#s0">Hướng dẫn</a><a class="p1" href="#s1">1. は・も・の・か</a><a class="p2" href="#s2">2. が・を・と・や</a><a class="p3" href="#s3">3. に・へ・で・から・まで</a><a class="p4" href="#s4">4. Mẫu câu U7–9</a><a class="p5" href="#s5">5. Lỗi hay gặp</a><a class="p6" href="#s6">6. Tổng ôn</a><a class="p8" href="#s8">Bảng tổng hợp</a></nav>
+<main>
+<section id="s0" class="p0"><div class="hd">Hướng dẫn sử dụng</div><div class="bd">
+<p>Tài liệu tổng hợp <b>các trợ từ (助詞) đã học trong giáo trình NEJ Vol.1, Unit 1–9</b>. Ví dụ lấy từ công việc hằng ngày tại Nitto Việt Nam: văn phòng, nhà máy, kho, kiểm tra sản phẩm.</p>
+<ol class="steps">
+<li>Phần 1 → Phần 4: trợ từ theo nhóm, kèm ví dụ và bài tập ngắn.</li>
+<li>Phần 5: <b>những lỗi lớp mình hay gặp</b>.</li>
+<li>Phần 6: bài tổng ôn, nên làm lại nhiều lần.</li>
+<li>Bài điền: <b>gõ trợ từ vào ô trống</b> rồi bấm <b>Kiểm tra</b> (ô xanh = đúng, ô đỏ = sai). Bài chọn: bấm trực tiếp vào đáp án.</li>
+<li><b>Bảng tổng hợp</b> ở cuối để tra nhanh.</li>
+</ol>
+<div class="tip">Ký hiệu: <span class="u">U3</span> = mẫu câu học ở Unit 3. Ô có ⚠ là lỗi hay mắc.<br>
+Cách đọc đặc biệt: trợ từ <b>は</b> đọc là <b>wa</b>, <b>へ</b> đọc là <b>e</b>, <b>を</b> đọc là <b>o</b>.</div>
+<p style="color:var(--muted);font-size:.9rem">Mẹo gõ: gõ trợ từ bằng <b>hiragana</b> (は, を, へ…). Câu có 2 đáp án đúng thì gõ 1 trong 2 đều được.</p>
+</div></section>
+<section id="s1" class="p1"><div class="hd">Phần 1. は・も・の・か （Unit 1–4）</div><div class="bd"><p>Nhóm trợ từ dùng ngay từ bài đầu: tự giới thiệu, hỏi đáp, nối danh từ.</p>
+<h3>1.1. は: đánh dấu chủ đề <span class="u">U1</span></h3>
+<p>Đặt sau danh từ để nêu <span class="hl">chủ đề của câu</span> ("Nói về N thì…"). Đọc là <b>wa</b>.</p>
+<div class="tw"><table><thead><tr><th>Cấu trúc</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N1 は N2 です</td><td>わたし<b>は</b>グエンです。</td><td>Tôi là Nguyễn.</td></tr><tr><td></td><td>山本さん<b>は</b>日本人です。</td><td>Anh Yamamoto là người Nhật.</td></tr><tr><td>N は N ではありません</td><td>わたし<b>は</b>営業部の社員ではありません。</td><td>Tôi không phải nhân viên phòng Kinh doanh.</td></tr></tbody></table></div><div class="tip">💡 は còn dùng để <b>đối chiếu</b> 2 sự việc: 日本語は少しわかります。でも、英語<b>は</b>あまりわかりません。 (Tiếng Nhật thì hiểu một chút, còn tiếng Anh <i>thì</i> không hiểu lắm.)</div>
+<h3>1.2. も: "cũng" <span class="u">U3</span></h3>
+<div class="tw"><table><thead><tr><th>Cấu trúc</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N1 は ～です。N2 も ～です。</td><td>山本さんは日本人です。田中さん<b>も</b>日本人です。</td><td>Anh Yamamoto là người Nhật. Anh Tanaka cũng là người Nhật.</td></tr></tbody></table></div><div class="warn">⚠ も <b>thay thế</b> cho は / が / を, không đứng cùng: ✖ 田中さん<s>はも</s> → ✔ 田中さん<b>も</b>.</div>
+<h3>1.3. の: nối 2 danh từ <span class="u">U1</span> <span class="u">U3</span> <span class="u">U4</span></h3>
+<div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N1 thuộc tổ chức, bộ phận N2</td><td>Nittoベトナム<b>の</b>社員です。<br>品質保証部<b>の</b>グエンです。</td><td>Nhân viên Nitto Việt Nam.<br>Nguyễn của phòng Đảm bảo chất lượng.</td></tr><tr><td>Sở hữu "của"</td><td>わたし<b>の</b>パソコンです。</td><td>Máy tính của tôi.</td></tr><tr><td>Nのとき "khi…"</td><td>会議<b>の</b>とき、日本語を使います。</td><td>Khi họp thì dùng tiếng Nhật.</td></tr><tr><td>Nのあと "sau…"</td><td>ひるごはん<b>の</b>あと、現場に行きます。</td><td>Sau bữa trưa thì xuống hiện trường.</td></tr></tbody></table></div><div class="warn">⚠ Thứ tự ngược với tiếng Việt: <b>わたしのパソコン</b> = máy tính <i>của tôi</i> (người sở hữu đứng trước).</div>
+<h3>1.4. か: câu hỏi / "hoặc" <span class="u">U1</span> <span class="u">U4</span></h3>
+<div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>Cuối câu → câu hỏi</td><td>グエンさんは品質保証部です<b>か</b>。<br>— はい、そうです。</td><td>Anh Nguyễn ở phòng Đảm bảo chất lượng phải không?</td></tr><tr><td>N1 か N2 → "hoặc"</td><td>8時<b>か</b>8時半に会社に来ます。</td><td>Đến công ty lúc 8h hoặc 8h30.</td></tr></tbody></table></div><h3 class="ex-title">✏️ Bài tập 1. Điền は・も・の・か</h3><div class="ex" id="ex1"><ol class="fill"><li>はじめまして。わたし<input class="w s" data-ans='["は"]' autocomplete="off" placeholder="?"><span class="key">は</span>グエンです。</li><li>Nittoベトナム<input class="w s" data-ans='["の"]' autocomplete="off" placeholder="?"><span class="key">の</span>社員です。</li><li>山本さんは日本人です。田中さん<input class="w s" data-ans='["も"]' autocomplete="off" placeholder="?"><span class="key">も</span>日本人です。</li><li>A：ハンさんは品質保証部です<input class="w s" data-ans='["か"]' autocomplete="off" placeholder="?"><span class="key">か</span>。　B：はい、そうです。</li><li>8時<input class="w s" data-ans='["か"]' autocomplete="off" placeholder="?"><span class="key">か</span>8時半に会社に来ます。</li><li>日本語は少しわかります。でも、英語<input class="w s" data-ans='["は"]' autocomplete="off" placeholder="?"><span class="key">は</span>あまりわかりません。<span class="tag">đối chiếu</span></li></ol><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div></div></section>
+<section id="s2" class="p2"><div class="hd">Phần 2. が・を・と・や （Unit 2–3, 7–9）</div><div class="bd"><p>Nhóm trợ từ đi với <span class="hl">đối tượng của động từ, tính từ</span> và trợ từ <span class="hl">liệt kê</span>.</p>
+<h3>2.1. が: đối tượng của すき・できる・見える… <span class="u">U3</span> <span class="u">U7</span> <span class="u">U8</span></h3>
+<div class="tw"><table><thead><tr><th>Cấu trúc</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N が すきです／すきではありません</td><td>コーヒー<b>が</b>すきです。<br>なに<b>が</b>すきですか。</td><td>Tôi thích cà phê. / Bạn thích gì?</td></tr><tr><td>N が できます・わかります</td><td>日本語<b>が</b>少しできます。</td><td>Tôi biết một chút tiếng Nhật.</td></tr><tr><td>N が 見えます・聞こえます</td><td>会議室から工場<b>が</b>見えます。</td><td>Từ phòng họp nhìn thấy nhà máy.</td></tr><tr><td>N1 は N2 が ～ (đặc điểm của N1)</td><td>山本さんは日本語<b>が</b>上手です。<br>部長はあたま<b>が</b>いいです。</td><td>Anh Yamamoto giỏi tiếng Nhật. / Trưởng phòng rất thông minh.</td></tr></tbody></table></div><div class="warn">⚠ <b>すき・きらい・じょうず・へた・わかります・できます・見えます・聞こえます</b> dùng <b>が</b>, không dùng を: ✖ コーヒー<s>を</s>すきです → ✔ コーヒー<b>が</b>すきです.</div>
+<h3>2.2. を: đối tượng của hành động <span class="u">U3</span></h3>
+<div class="tw"><table><thead><tr><th>Cấu trúc</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N を Vます</td><td>毎朝、メール<b>を</b>チェックします。<br>材料<b>を</b>確認します。<br>製品<b>を</b>検査します。</td><td>Mỗi sáng kiểm tra email. / Kiểm tra nguyên liệu. / Kiểm tra sản phẩm.</td></tr><tr><td>なに を Vますか</td><td>ひるごはんは、何<b>を</b>食べますか。</td><td>Bữa trưa bạn ăn gì?</td></tr><tr><td>N を Vたいです <span class="u">U9</span></td><td>日本の工場<b>を</b>（<b>が</b>）見たいです。</td><td>Tôi muốn xem nhà máy ở Nhật.</td></tr></tbody></table></div><h3>2.3. と: "và" (kể hết) / "cùng với" <span class="u">U2</span> <span class="u">U3</span></h3>
+<div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N1 と N2: liệt kê <b>đầy đủ</b></td><td>部長<b>と</b>課長が会議に出ます。</td><td>Trưởng phòng và phó phòng dự họp.</td></tr><tr><td>N(người) と いっしょに V</td><td>チームのメンバー<b>と</b>いっしょにひるごはんを食べます。</td><td>Ăn trưa cùng các thành viên trong nhóm.</td></tr></tbody></table></div><h3>2.4. や: liệt kê tiêu biểu <span class="u">U3</span></h3>
+<div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N1 や N2 (など): nêu vài ví dụ, <b>còn thứ khác</b></td><td>会社は、へんこうばん<b>や</b>ほごフィルムなどを作っています。</td><td>Công ty sản xuất tấm lọc phân cực, phim bảo vệ…</td></tr></tbody></table></div><div class="warn">⚠ <b>と</b> = kể hết (chỉ có A và B). <b>や</b> = kể vài cái tiêu biểu (A, B và còn nữa).</div><h3 class="ex-title">✏️ Bài tập 2. Điền が・を・と・や</h3><div class="ex" id="ex2"><ol class="fill"><li>わたしは、コーヒー<input class="w s" data-ans='["が"]' autocomplete="off" placeholder="?"><span class="key">が</span>すきです。</li><li>毎朝、メール<input class="w s" data-ans='["を"]' autocomplete="off" placeholder="?"><span class="key">を</span>チェックします。</li><li>現場で、製品<input class="w s" data-ans='["を"]' autocomplete="off" placeholder="?"><span class="key">を</span>検査します。</li><li>会社は、へんこうばん<input class="w s" data-ans='["や"]' autocomplete="off" placeholder="?"><span class="key">や</span>ほごフィルムなどを作っています。<span class="tag">còn thứ khác</span></li><li>チームのメンバー<input class="w s" data-ans='["と"]' autocomplete="off" placeholder="?"><span class="key">と</span>いっしょに、ひるごはんを食べます。</li><li>会議室の窓から、工場<input class="w s" data-ans='["が"]' autocomplete="off" placeholder="?"><span class="key">が</span>見えます。</li></ol><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div></div></section>
+<section id="s3" class="p3"><div class="hd">Phần 3. に・へ・で・から・まで （Unit 1, 3–6）</div><div class="bd"><p>Nhóm trợ từ chỉ <span class="hl">thời gian, nơi chốn, phương tiện, mục đích</span>.</p>
+<h3>3.1. に: các cách dùng chính</h3>
+<div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>① Thời điểm <span class="u">U4</span></td><td>7時半<b>に</b>会社に来ます。<br>何時<b>に</b>うちに帰りますか。</td><td>Đến công ty lúc 7h30.</td></tr><tr><td>② Tần suất <span class="u">U3</span></td><td>1日<b>に</b>2回、メールをチェックします。</td><td>Một ngày kiểm tra email 2 lần.</td></tr><tr><td>③ Điểm đến <span class="u">U4</span></td><td>会社<b>に</b>行きます。<br>うち<b>に</b>帰ります。</td><td>Đi đến công ty. / Về nhà.</td></tr><tr><td>④ Nơi tồn tại <span class="u">U5</span></td><td>倉庫<b>に</b>製品がたくさんあります。<br>事務所<b>に</b>山本さんがいます。</td><td>Trong kho có nhiều sản phẩm. / Ở văn phòng có anh Yamamoto.</td></tr><tr><td>⑤ Mục đích đi <span class="u">U6</span></td><td>チームと飲み<b>に</b>行きます。<br>工場を見<b>に</b>行きます。</td><td>Đi nhậu với nhóm. / Đi xem nhà máy.</td></tr></tbody></table></div><div class="warn">⚠ Từ chỉ thời gian <b>không có con số</b> thường <b>không dùng に</b>: 毎朝、今日、明日、毎日… (✔ 毎朝、メールをチェックします).<br>
+⚠ Mục đích: động từ bỏ ます rồi + に: 飲<s>みます</s> → 飲み<b>に</b>行きます.</div>
+<h3>3.2. へ: hướng di chuyển <span class="u">U6</span></h3><div class="tw"><table><thead><tr><th>Cấu trúc</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N(nơi) へ 行きます・来ます・帰ります</td><td>来週、バクニンの工場<b>へ</b>行きます。</td><td>Tuần sau đi nhà máy Bắc Ninh.</td></tr></tbody></table></div><div class="tip">💡 Với 行きます・来ます・帰ります, dùng <b>へ</b> hay <b>に</b> đều đúng.</div><h3>3.3. で: nơi diễn ra hành động / phương tiện <span class="u">U4</span> <span class="u">U6</span></h3><div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>① Nơi hành động xảy ra</td><td>現場<b>で</b>検査をします。<br>食堂<b>で</b>ひるごはんを食べます。</td><td>Kiểm tra ở hiện trường. / Ăn trưa ở nhà ăn.</td></tr><tr><td>② Phương tiện, công cụ</td><td>バイク<b>で</b>会社に来ます。<br>メール<b>で</b>連絡します。</td><td>Đến công ty bằng xe máy. / Liên lạc bằng email.</td></tr><tr><td>③ Số người cùng làm</td><td>ふたり<b>で</b>倉庫を確認します。</td><td>Hai người cùng kiểm tra kho.</td></tr></tbody></table></div><h3>3.4. から・まで: "từ … đến …" <span class="u">U1</span> <span class="u">U4</span></h3><div class="tw"><table><thead><tr><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>Thời gian</td><td>8時<b>から</b>5時<b>まで</b>、仕事をします。</td><td>Làm việc từ 8h đến 5h.</td></tr><tr><td>Địa điểm</td><td>うち<b>から</b>会社<b>まで</b>30分です。</td><td>Từ nhà đến công ty mất 30 phút.</td></tr><tr><td>Xuất phát</td><td>ハノイ<b>から</b>来ました。</td><td>Tôi đến từ Hà Nội.</td></tr></tbody></table></div><h3 class="ex-title">✏️ Bài tập 3a. Điền に・へ・で・から・まで</h3><div class="ex" id="ex3a"><ol class="fill"><li>毎朝、7時半<input class="w s" data-ans='["に"]' autocomplete="off" placeholder="?"><span class="key">に</span>会社に来ます。</li><li>バイク<input class="w s" data-ans='["で"]' autocomplete="off" placeholder="?"><span class="key">で</span>会社へ行きます。</li><li>8時<input class="w s" data-ans='["から"]' autocomplete="off" placeholder="?"><span class="key">から</span>5時<input class="w s" data-ans='["まで"]' autocomplete="off" placeholder="?"><span class="key">まで</span>、仕事をします。</li><li>現場<input class="w s" data-ans='["で"]' autocomplete="off" placeholder="?"><span class="key">で</span>、製品を検査します。</li><li>倉庫<input class="w s" data-ans='["に"]' autocomplete="off" placeholder="?"><span class="key">に</span>、製品がたくさんあります。</li><li>金曜日の夜、チームと飲み<input class="w s" data-ans='["に"]' autocomplete="off" placeholder="?"><span class="key">に</span>行きます。</li></ol><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div><h3 class="ex-title">✏️ Bài tập 3b. Bấm chọn に hay で</h3><div class="ex" id="ex3b"><ol class="fill"><li>会社<span class="opts"><button class="opt" data-ok="1">に</button><button class="opt" data-ok="0">で</button></span>来ます。</li><li>会議室<span class="opts"><button class="opt" data-ok="0">に</button><button class="opt" data-ok="1">で</button></span>会議をします。</li><li>事務所<span class="opts"><button class="opt" data-ok="1">に</button><button class="opt" data-ok="0">で</button></span>パソコンがあります。</li><li>食堂<span class="opts"><button class="opt" data-ok="0">に</button><button class="opt" data-ok="1">で</button></span>ひるごはんを食べます。</li><li>バイク<span class="opts"><button class="opt" data-ok="0">に</button><button class="opt" data-ok="1">で</button></span>会社に来ます。</li><li>月曜日<span class="opts"><button class="opt" data-ok="1">に</button><button class="opt" data-ok="0">で</button></span>レポートを送ります。</li></ol><div class="btns"><button class="reset">Làm lại</button></div></div></div></section>
+<section id="s4" class="p4"><div class="hd">Phần 4. Trợ từ trong mẫu câu Unit 7–9</div><div class="bd"><p>Mẫu câu Unit 7–9 có trợ từ đi kèm cố định. Học thuộc cả cụm sẽ dùng đúng nhanh hơn.</p><div class="tw"><table><thead><tr><th>Mẫu câu</th><th>Trợ từ cần nhớ</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody><tr><td>N1 より N2 のほうが A <span class="u">U7</span></td><td>より・の・が</td><td>コーヒー<b>より</b>こうちゃ<b>の</b>ほう<b>が</b>すきです。</td><td>Tôi thích trà hơn cà phê.</td></tr><tr><td>～から (lý do) <span class="u">U7</span></td><td>から (cuối vế)</td><td>どうして日本語を勉強しますか。<br>— 会社に日本人がいます<b>から</b>。</td><td>Sao bạn học tiếng Nhật? — Vì công ty có người Nhật.</td></tr><tr><td>～し、～ <span class="u">U7</span></td><td>し</td><td>この工場は広いです<b>し</b>、きれいです。</td><td>Nhà máy này vừa rộng vừa sạch.</td></tr><tr><td>Vませんか — いいです<b>ね</b> <span class="u">U7</span></td><td>ね (cuối câu)</td><td>いっしょに現場を確認しませんか。— はい、いいです<b>ね</b>。</td><td>Cùng kiểm tra hiện trường nhé? — Vâng, được đấy.</td></tr><tr><td>N(nơi) に 住んでいます <span class="u">U8</span></td><td>に</td><td>バクニン<b>に</b>住んでいます。</td><td>Tôi sống ở Bắc Ninh.</td></tr><tr><td>N(nơi) で 働いています <span class="u">U8</span></td><td>で</td><td>Nittoベトナム<b>で</b>働いています。</td><td>Tôi làm việc ở Nitto Việt Nam.</td></tr><tr><td>Vたこと が あります <span class="u">U9</span></td><td>が</td><td>日本へ行ったこと<b>が</b>あります。</td><td>Tôi đã từng đi Nhật.</td></tr></tbody></table></div><div class="warn">⚠ <b>住んでいます</b> đi với <b>に</b> (nơi ở), còn <b>働いています・勉強しています</b> đi với <b>で</b> (nơi diễn ra hoạt động).</div><h3 class="ex-title">✏️ Bài tập 4. Điền trợ từ trong mẫu câu Unit 7–9</h3><div class="ex" id="ex4"><ol class="fill"><li>コーヒー<input class="w s" data-ans='["より"]' autocomplete="off" placeholder="?"><span class="key">より</span>こうちゃのほうがすきです。</li><li>電車よりバイクのほう<input class="w s" data-ans='["が"]' autocomplete="off" placeholder="?"><span class="key">が</span>便利です。</li><li>A：どうして日本語を勉強しますか。　B：会社に日本人がいます<input class="w s" data-ans='["から"]' autocomplete="off" placeholder="?"><span class="key">から</span>。</li><li>わたしは、バクニン<input class="w s" data-ans='["に"]' autocomplete="off" placeholder="?"><span class="key">に</span>住んでいます。</li><li>Nittoベトナム<input class="w s" data-ans='["で"]' autocomplete="off" placeholder="?"><span class="key">で</span>働いています。</li><li>日本へ行ったこと<input class="w s" data-ans='["が"]' autocomplete="off" placeholder="?"><span class="key">が</span>あります。</li></ol><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div></div></section>
+<section id="s5" class="p5"><div class="hd">Phần 5. Lỗi hay gặp của lớp</div><div class="bd"><p>Các lỗi lớp mình hay gặp ở khóa trước và cách chọn nhanh.</p><div class="tw"><table><thead><tr><th>Cặp</th><th>Chọn thế nào</th><th>Ví dụ</th></tr></thead><tbody><tr><td><b>は</b> ↔ <b>が</b></td><td>は: nêu chủ đề. が: đứng sau <b>từ để hỏi</b> (だれ・なに) và trong câu trả lời; đi với すき・できる・見える…</td><td>わたし<b>は</b>グエンです。<br>だれ<b>が</b>山本さんですか。— あの人<b>が</b>山本さんです。</td></tr><tr><td><b>を</b> ↔ <b>が</b></td><td>Động từ hành động (食べます・見ます・検査します) → を. すき・できます・見えます → が.</td><td>テレビ<b>を</b>見ます。↔ 工場<b>が</b>見えます。</td></tr><tr><td><b>に</b> ↔ <b>で</b></td><td>Có <b>hành động</b> diễn ra → で. <b>Điểm đến, nơi tồn tại, nơi ở</b> → に.</td><td>倉庫<b>で</b>在庫を確認します。↔ 倉庫<b>に</b>製品があります。</td></tr><tr><td><b>あります</b> ↔ <b>います</b> ⚠</td><td>Đồ vật, cây cối → あります. Người, con vật → います.</td><td>事務所にパソコンが<b>あります</b>。↔ 事務所に山本さんが<b>います</b>。</td></tr><tr><td><b>と</b> ↔ <b>や</b></td><td>と: kể hết. や: kể vài cái tiêu biểu.</td><td>パン<b>と</b>コーヒー ↔ パン<b>や</b>サラダ（など）</td></tr><tr><td><b>と</b> ↔ <b>そして</b> ⚠</td><td>と chỉ nối <b>2 danh từ</b>. Nối <b>2 câu</b> thì dùng そして.</td><td>メールをチェックします。<b>そして</b>、会議をします。<br>✖ メールをチェックします<s>と</s>、会議をします。</td></tr></tbody></table></div><h3 class="ex-title">✏️ Bài tập 5. Bấm chọn đáp án đúng</h3><div class="ex" id="ex5"><ol class="fill"><li>はじめまして。わたし<span class="opts"><button class="opt" data-ok="1">は</button><button class="opt" data-ok="0">が</button></span>グエンです。</li><li>A：だれ<span class="opts"><button class="opt" data-ok="0">は</button><button class="opt" data-ok="1">が</button></span>山本さんですか。　B：あの人が山本さんです。</li><li>グエンさんは、日本語<span class="opts"><button class="opt" data-ok="1">が</button><button class="opt" data-ok="0">を</button></span>少しできます。</li><li>ひるごはんは、何<span class="opts"><button class="opt" data-ok="0">が</button><button class="opt" data-ok="1">を</button></span>食べますか。</li><li>倉庫<span class="opts"><button class="opt" data-ok="1">に</button><button class="opt" data-ok="0">で</button></span>製品がたくさんあります。</li><li>倉庫<span class="opts"><button class="opt" data-ok="0">に</button><button class="opt" data-ok="1">で</button></span>在庫を確認します。</li><li>事務所に山本さんが<span class="opts"><button class="opt" data-ok="0">あります</button><button class="opt" data-ok="1">います</button></span>。</li><li>会議室にプロジェクターが<span class="opts"><button class="opt" data-ok="1">あります</button><button class="opt" data-ok="0">います</button></span>。</li><li>あさごはんは、パン<span class="opts"><button class="opt" data-ok="1">と</button><button class="opt" data-ok="0">や</button></span>コーヒーだけです。<span class="tag">chỉ 2 món</span></li><li>メールをチェックします。<span class="opts"><button class="opt" data-ok="0">と</button><button class="opt" data-ok="1">そして</button></span>、会議をします。</li></ol><div class="btns"><button class="reset">Làm lại</button></div></div></div></section>
+<section id="s6" class="p6"><div class="hd">Phần 6. Tổng ôn</div><div class="bd"><p>Bài tổng ôn trộn các trợ từ Unit 1–9 trong đoạn giới thiệu một ngày làm việc ở Nitto. Nên làm lại sau mỗi bài ôn trên Zalo.</p><h3 class="ex-title">✏️ Bài tập 6a. わたしの一日 (14 ô)</h3><div class="ex" id="ex61"><ol class="fill"><li>はじめまして。わたし<input class="w s" data-ans='["は"]' autocomplete="off" placeholder="?"><span class="key">は</span>グエンです。</li><li>Nittoベトナム<input class="w s" data-ans='["の"]' autocomplete="off" placeholder="?"><span class="key">の</span>社員です。品質保証部<input class="w s" data-ans='["で"]' autocomplete="off" placeholder="?"><span class="key">で</span>働いています。</li><li>うち<input class="w s" data-ans='["から"]' autocomplete="off" placeholder="?"><span class="key">から</span>会社<input class="w s" data-ans='["まで"]' autocomplete="off" placeholder="?"><span class="key">まで</span>、バイク<input class="w s" data-ans='["で"]' autocomplete="off" placeholder="?"><span class="key">で</span>30分です。</li><li>毎朝、7時半<input class="w s" data-ans='["に"]' autocomplete="off" placeholder="?"><span class="key">に</span>会社に来ます。</li><li>まず、メール<input class="w s" data-ans='["を"]' autocomplete="off" placeholder="?"><span class="key">を</span>チェックします。</li><li>つぎに、現場<input class="w s" data-ans='["で"]' autocomplete="off" placeholder="?"><span class="key">で</span>製品<input class="w s" data-ans='["を"]' autocomplete="off" placeholder="?"><span class="key">を</span>検査します。</li><li>ひるごはんは、チームのメンバー<input class="w s" data-ans='["と"]' autocomplete="off" placeholder="?"><span class="key">と</span>いっしょに食べます。</li><li>わたしは、コーヒー<input class="w s" data-ans='["が"]' autocomplete="off" placeholder="?"><span class="key">が</span>すきです。</li><li>金曜日の夜は、ときどきチームと飲み<input class="w s" data-ans='["に"]' autocomplete="off" placeholder="?"><span class="key">に</span>行きます。</li><li>いつか、日本の本社<input class="w s" data-ans='["へ", "に"]' autocomplete="off" placeholder="?"><span class="key">へ/に</span>行きたいです。</li></ol><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div><h3 class="ex-title">✏️ Bài tập 6b. Hội thoại ở công ty (5 ô)</h3><div class="ex" id="ex62"><ol class="fill"><li>山本：リンさん、ちょっといいですか。昨日、お客さん<input class="w s" data-ans='["から"]' autocomplete="off" placeholder="?"><span class="key">から</span>クレームがありました。</li><li>山本：今日の午後、いっしょに現場<input class="w s" data-ans='["を"]' autocomplete="off" placeholder="?"><span class="key">を</span>確認しませんか。</li><li>リン：はい、いいです<input class="w s" data-ans='["ね"]' autocomplete="off" placeholder="?"><span class="key">ね</span>。</li><li>（現場で）リン：この機械<input class="w s" data-ans='["の"]' autocomplete="off" placeholder="?"><span class="key">の</span>安全カバーが少しゆるいですね。</li><li>山本：そうですね。担当者<input class="w s" data-ans='["に", "と"]' autocomplete="off" placeholder="?"><span class="key">に/と</span>話しましょう。</li></ol><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div></div></section>
+<section id="s8" class="p8"><div class="hd">Bảng tổng hợp trợ từ</div><div class="bd"><p>Tra nhanh toàn bộ trợ từ trong tài liệu.</p><div class="tw"><table><thead><tr><th>Trợ từ</th><th>Chức năng</th><th>Ví dụ</th><th>Unit</th></tr></thead><tbody><tr><td><b>は</b> (wa)</td><td>Chủ đề; đối chiếu</td><td>わたしはグエンです。／英語はあまりわかりません。</td><td>1, 6</td></tr><tr><td><b>も</b></td><td>"Cũng"</td><td>田中さんも日本人です。</td><td>3</td></tr><tr><td><b>の</b></td><td>Nối 2 danh từ; Nのとき・Nのあと</td><td>Nittoベトナムの社員／会議のとき／ひるごはんのあと</td><td>1, 3, 4</td></tr><tr><td><b>か</b></td><td>Câu hỏi; "hoặc"</td><td>品質保証部ですか。／8時か8時半</td><td>1, 4</td></tr><tr><td><b>が</b></td><td>Đối tượng của すき・できる・見える…; N1はN2が; ～ことがあります</td><td>コーヒーがすきです。／日本語が上手です。</td><td>3, 7, 8, 9</td></tr><tr><td><b>を</b> (o)</td><td>Đối tượng của hành động</td><td>製品を検査します。</td><td>3, 9</td></tr><tr><td><b>と</b></td><td>"Và" (kể hết); "cùng với"</td><td>部長と課長／メンバーといっしょに</td><td>2, 3</td></tr><tr><td><b>や</b></td><td>Liệt kê tiêu biểu</td><td>へんこうばんやほごフィルム</td><td>3</td></tr><tr><td><b>に</b></td><td>Thời điểm; tần suất; điểm đến; nơi tồn tại; mục đích; nơi ở</td><td>7時半に／1日に2回／会社に行きます／倉庫に製品があります／飲みに行きます／バクニンに住んでいます</td><td>3, 4, 5, 6, 8</td></tr><tr><td><b>へ</b> (e)</td><td>Hướng di chuyển</td><td>工場へ行きます。</td><td>6</td></tr><tr><td><b>で</b></td><td>Nơi hành động; phương tiện; số người</td><td>現場で検査します／バイクで来ます／ふたりで</td><td>4, 6, 8</td></tr><tr><td><b>から・まで</b></td><td>Từ … đến … (thời gian, nơi chốn); xuất phát</td><td>8時から5時まで／ハノイから来ました</td><td>1, 4</td></tr><tr><td><b>から</b> (cuối vế)</td><td>"Vì"</td><td>日本人がいますから。</td><td>7</td></tr><tr><td><b>より</b></td><td>So sánh "hơn"</td><td>コーヒーよりこうちゃのほうがすきです。</td><td>7</td></tr><tr><td><b>し</b></td><td>Liệt kê lý do, đặc điểm</td><td>広いですし、きれいです。</td><td>7</td></tr><tr><td><b>ね</b></td><td>Cuối câu: đồng tình</td><td>いいですね。</td><td>7</td></tr></tbody></table></div></div></section>
+
+</main>
+<footer>NiX Education · Tài liệu ôn tập lớp Nitto Basic · Nguồn: 文型リスト Unit 1–9, giáo trình NEJ・テーマで学ぶ基礎日本語 Vol.1</footer>
+
+<script>
+function norm(s){return s.replace(/[\s　。．.、,！!]/g,'').replace(/[（(][^）)]*[）)]/g,'').trim().toLowerCase();}
+document.querySelectorAll('.ex').forEach(function(ex){
+  var inputs=ex.querySelectorAll('input[data-ans]');
+  var btns=ex.querySelector('.btns');
+  var score=document.createElement('span');score.className='score';btns.appendChild(score);
+  function check(){
+    var ok=0,total=inputs.length;
+    inputs.forEach(function(inp){
+      var alts=JSON.parse(inp.dataset.ans).map(norm);
+      var v=norm(inp.value);
+      inp.classList.remove('ok','ng');
+      if(!v){return;}
+      if(alts.indexOf(v)>=0){inp.classList.add('ok');ok++;}else{inp.classList.add('ng');}
+    });
+    score.textContent='Đúng '+ok+'/'+total;
+  }
+  var c=ex.querySelector('.check'); if(c) c.onclick=check;
+  var s=ex.querySelector('.show'); if(s) s.onclick=function(){ex.classList.toggle('showkey');s.textContent=ex.classList.contains('showkey')?'Ẩn đáp án':'Hiện đáp án';};
+  ex.querySelector('.reset').onclick=function(){
+    inputs.forEach(function(i){i.value='';i.classList.remove('ok','ng');});
+    ex.querySelectorAll('.opt').forEach(function(o){o.classList.remove('ok','ng');o.disabled=false;});
+    ex.classList.remove('showkey'); if(s) s.textContent='Hiện đáp án'; score.textContent='';
+  };
+  inputs.forEach(function(inp){inp.addEventListener('keydown',function(e){if(e.key==='Enter'){check();}});});
+  ex.querySelectorAll('li').forEach(function(li){
+    var opts=li.querySelectorAll('.opt');
+    opts.forEach(function(o){o.onclick=function(){
+      if(o.dataset.ok==='1'){o.classList.add('ok');opts.forEach(function(x){x.disabled=true;});}
+      else{o.classList.add('ng');}
+      var all=ex.querySelectorAll('li'),done=0;
+      all.forEach(function(l){if(l.querySelector('.opt.ok'))done++;});
+      score.textContent='Đã đúng '+done+'/'+all.length;
+    };});
+  });
+});
+</script>
+
+
+</body>
+</html>
