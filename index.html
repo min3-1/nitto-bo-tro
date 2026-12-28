@@ -56,7 +56,11 @@
         return "Ôn tập trợ từ · Unit 1–9";
       }
 
-      return name.replace(/_/g, " ");
+      if (name === "Nitto_TaiLieuOnTap_ChiaThe_U4-9") {
+  return "Ôn tập chia thể · Unit 4–9";
+}
+
+return name.replace(/_/g, " ");
     }
 
     async function loadDocuments() {
