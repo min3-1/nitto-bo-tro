@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn tập số đếm, giờ, ngày tháng · Nitto Basic</title>
+<style>
+:root{--ink:#1f2937;--muted:#6b7280;--line:#e5e7eb;--bg:#f7f8fb;--card:#fff;--ok:#16a34a;--okbg:#dcfce7;--ng:#dc2626;--ngbg:#fee2e2;--warn:#b45309;--warnbg:#fff7ed}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:16px}
+header.hero{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:36px 20px 28px;text-align:center}
+.hero h1{margin:0 0 6px;font-size:1.7rem}
+.hero p{margin:0;opacity:.9}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;padding:8px 12px;box-shadow:0 2px 6px rgba(0,0,0,.04)}
+nav a{display:inline-block;margin:2px 4px;padding:5px 12px;border-radius:999px;font-size:.88rem;text-decoration:none;color:#fff;font-weight:600}
+main{max-width:980px;margin:0 auto;padding:20px 14px 60px}
+section{background:var(--card);border-radius:14px;margin:22px 0;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden;scroll-margin-top:60px}
+section>.hd{padding:14px 20px;color:#fff;font-size:1.25rem;font-weight:700}
+section>.bd{padding:6px 20px 20px}
+h3{margin:22px 0 8px;font-size:1.08rem;padding-left:10px;border-left:4px solid var(--c)}
+h3.ex-title{background:var(--cl);border-left:none;padding:8px 12px;border-radius:8px;color:var(--c)}
+.p0{--c:#475569;--cl:#f1f5f9}.p1{--c:#2563eb;--cl:#eff6ff}.p2{--c:#059669;--cl:#ecfdf5}.p3{--c:#7c3aed;--cl:#f5f3ff}
+.p4{--c:#ea580c;--cl:#fff7ed}.p5{--c:#db2777;--cl:#fdf2f8}.p6{--c:#0891b2;--cl:#ecfeff}.p7{--c:#334155;--cl:#f8fafc}
+section>.hd{background:var(--c)} nav a.p0,nav a.p1,nav a.p2,nav a.p3,nav a.p4,nav a.p5,nav a.p6,nav a.p7{background:var(--c)}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--cl);color:var(--c);font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even) td{background:#fafafa}
+.warn{background:var(--warnbg);border-left:4px solid #f59e0b;border-radius:8px;padding:10px 14px;margin:12px 0;color:#7c2d12}
+.warn b{color:#9a3412}
+.tip{background:var(--cl);border-radius:8px;padding:10px 14px;margin:12px 0}
+.hl{color:var(--c);font-weight:700}
+.jp{font-size:1.05em}
+ul,ol{padding-left:22px}
+/* exercises */
+.ex{background:var(--cl);border-radius:10px;padding:12px;margin:10px 0 18px}
+.ext td{background:#fff!important}
+.ext td.n{width:34px;color:var(--muted);text-align:center}
+.ext td.given{font-weight:700;white-space:nowrap}
+.ext input{width:100%;min-width:90px;padding:6px 8px;border:1.5px solid #cbd5e1;border-radius:6px;font-size:1rem;font-family:inherit}
+.ext input:focus,.fill input:focus{outline:none;border-color:var(--c);box-shadow:0 0 0 3px var(--cl)}
+.fill{margin:0;padding-left:24px}
+.fill li{margin:10px 0;background:#fff;padding:8px 10px;border-radius:8px}
+.fill input.w{width:150px;margin:0 4px;padding:5px 8px;border:1.5px solid #cbd5e1;border-radius:6px;font-size:1rem;font-family:inherit}
+#ex6a .fill input.w{width:260px}
+input.ok{border-color:var(--ok)!important;background:var(--okbg)}
+input.ng{border-color:var(--ng)!important;background:var(--ngbg)}
+.key{display:none;font-size:.85rem;color:var(--ok);font-weight:700;margin-left:4px}
+.ex.showkey .key{display:inline-block}
+.ext .key{display:none}.ex.showkey .ext .key{display:block}
+.tag{display:inline-block;font-size:.75rem;background:var(--c);color:#fff;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.btns{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.btns button,.opt{font-family:inherit;font-size:.92rem;border:none;border-radius:8px;padding:7px 14px;cursor:pointer;font-weight:600}
+.check{background:var(--c);color:#fff}.show{background:#fff;color:var(--c);border:1.5px solid var(--c)!important}.reset{background:#e5e7eb;color:#374151}
+.opts{display:inline-flex;gap:6px;margin:0 6px}
+.opt{background:#fff;border:1.5px solid #cbd5e1!important;padding:4px 12px}
+.opt.ok{background:var(--okbg);border-color:var(--ok)!important;color:var(--ok)}
+.opt.ng{background:var(--ngbg);border-color:var(--ng)!important;color:var(--ng)}
+.score{font-weight:700;color:var(--c);align-self:center}
+.steps li{margin:4px 0}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+@media print{nav,.btns{display:none}section{box-shadow:none;break-inside:auto}body{background:#fff}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}section>.hd,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media (max-width:600px){body{font-size:15px}.hero h1{font-size:1.35rem}section>.bd{padding:4px 12px 16px}th,td{padding:6px 7px}.fill input.w,#ex6a .fill input.w{width:100%;margin:6px 0}}
+
+ruby rt{font-size:.6em;color:#64748b}
+.unit{display:inline-block;font-size:.78rem;background:#fff;color:var(--c);border:1.5px solid var(--c);border-radius:999px;padding:0 8px;margin-left:8px;vertical-align:middle;font-weight:700}
+section>.hd .unit{background:#fff;border-color:#fff}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>Ôn tập số đếm, giờ, ngày tháng</h1>
+  <p>NEJ Vol.1 · Tài liệu bổ trợ lớp Nitto Basic · NiX Education</p>
+</header>
+<nav><a class="p0" href="#s0">Hướng dẫn</a><a class="p1" href="#s1">1. Số và tiền</a><a class="p2" href="#s2">2. Giờ, phút</a><a class="p3" href="#s3">3. Ngày tháng</a><a class="p4" href="#s4">4. Đếm người, vật</a><a class="p5" href="#s5">5. Từ chỉ thời gian</a></nav>
+<main>
+<section id="s0" class="p0"><div class="hd">Hướng dẫn sử dụng</div><div class="bd">
+<p>Tài liệu giúp anh/chị ôn lại <b>số đếm, giờ, ngày tháng và cách đếm người, đồ vật</b>. Đây là phần lớp mình hay sai nhất ở Bài 1 và Bài 2 (よにん, ろっぴゃく, ようか, とおか, じゅっぷん…).</p>
+<ol class="steps">
+<li>Đọc bảng của từng phần, chú ý các ô có ⚠ (cách đọc đặc biệt).</li>
+<li>Làm bài tập ngay sau mỗi phần: <b>gõ cách đọc bằng hiragana</b> rồi bấm <b>Kiểm tra</b> (ô xanh = đúng, ô đỏ = sai), hoặc <b>bấm chọn</b> đáp án đúng.</li>
+<li>Câu sai: đọc lại bảng rồi làm lại. Bấm <b>Hiện đáp án</b> khi cần.</li>
+</ol>
+<div class="tip">Mẹo: đọc to các bảng mỗi ngày 1 lần. Số đếm cần <b>nói được nhanh</b>, không chỉ nhìn là hiểu.</div>
+</div></section>
+<section id="s1" class="p1"><div class="hd">Phần 1. Số đếm và tiền<span class="unit">Unit 1–5</span></div><div class="bd">
+<h3>1.1. Từ 0 đến 10</h3>
+<div class="tw"><table><thead><tr><th>Số</th><th>Cách đọc</th><th>Số</th><th>Cách đọc</th></tr></thead><tbody><tr><td>0</td><td>ゼロ／れい</td><td>6</td><td>ろく</td></tr><tr><td>1</td><td>いち</td><td>7</td><td><b>なな</b>／しち</td></tr><tr><td>2</td><td>に</td><td>8</td><td>はち</td></tr><tr><td>3</td><td>さん</td><td>9</td><td><b>きゅう</b>／く</td></tr><tr><td>4</td><td><b>よん</b>／し</td><td>10</td><td>じゅう</td></tr><tr><td>5</td><td>ご</td><td></td><td></td></tr></tbody></table></div>
+<p>Từ 11 trở lên ghép lại: 11 じゅういち、20 にじゅう、45 よんじゅうご、99 きゅうじゅうきゅう.</p>
+<h3>1.2. Hàng trăm, hàng nghìn, hàng vạn</h3>
+<div class="tw"><table><thead><tr><th></th><th>百 (trăm)</th><th>千 (nghìn)</th><th>万 (vạn = 10.000)</th></tr></thead><tbody><tr><td>1</td><td>ひゃく</td><td>せん</td><td>いちまん</td></tr><tr><td>3</td><td>さん<b>びゃく</b> ⚠</td><td>さん<b>ぜん</b> ⚠</td><td>さんまん</td></tr><tr><td>6</td><td>ろ<b>っぴゃく</b> ⚠</td><td>ろくせん</td><td>ろくまん</td></tr><tr><td>8</td><td>は<b>っぴゃく</b> ⚠</td><td>は<b>っせん</b> ⚠</td><td>はちまん</td></tr><tr><td>Khác</td><td>にひゃく、よんひゃく、ごひゃく、ななひゃく、きゅうひゃく</td><td>にせん、よんせん、ごせん、ななせん、きゅうせん</td><td>にまん、ごまん、じゅうまん</td></tr></tbody></table></div>
+<div class="warn">⚠ Chỉ có <b>3, 6, 8</b> bị biến âm: 300 さんびゃく、600 ろっぴゃく、800 はっぴゃく、3000 さんぜん、8000 はっせん.<br>
+⚠ 1万 phải nói <b>いちまん</b> (không nói まん). Người Nhật đếm theo <b>vạn</b>: 10.000 = 1万、50.000 = 5万、100.000 = 10万.</div>
+<div class="tip">Tiền: số + <b>円（えん）</b>: 800円 はっぴゃくえん、3,500円 さんぜんごひゃくえん、12,000円 いちまんにせんえん.<br>
+Hỏi giá: いくらですか。</div>
+<h3 class="ex-title">✏️ Bài tập 1. Gõ cách đọc bằng hiragana</h3><div class="ex" id="ex1"><table class="ext"><thead><tr><th>#</th><th>Số</th><th>Cách đọc</th></tr></thead><tbody><tr><td class="n">1</td><td class="given">300</td><td><input data-ans="[&quot;さんびゃく&quot;]" autocomplete="off"><span class="key">さんびゃく</span></td></tr><tr><td class="n">2</td><td class="given">600</td><td><input data-ans="[&quot;ろっぴゃく&quot;]" autocomplete="off"><span class="key">ろっぴゃく</span></td></tr><tr><td class="n">3</td><td class="given">800</td><td><input data-ans="[&quot;はっぴゃく&quot;]" autocomplete="off"><span class="key">はっぴゃく</span></td></tr><tr><td class="n">4</td><td class="given">3,000</td><td><input data-ans="[&quot;さんぜん&quot;]" autocomplete="off"><span class="key">さんぜん</span></td></tr><tr><td class="n">5</td><td class="given">8,000</td><td><input data-ans="[&quot;はっせん&quot;]" autocomplete="off"><span class="key">はっせん</span></td></tr><tr><td class="n">6</td><td class="given">10,000</td><td><input data-ans="[&quot;いちまん&quot;]" autocomplete="off"><span class="key">いちまん</span></td></tr><tr><td class="n">7</td><td class="given">501人</td><td><input data-ans="[&quot;ごひゃくいちにん&quot;]" autocomplete="off"><span class="key">ごひゃくいちにん</span></td></tr><tr><td class="n">8</td><td class="given">650円</td><td><input data-ans="[&quot;ろっぴゃくごじゅうえん&quot;]" autocomplete="off"><span class="key">ろっぴゃくごじゅうえん</span></td></tr><tr><td class="n">9</td><td class="given">1,800円</td><td><input data-ans="[&quot;せんはっぴゃくえん&quot;]" autocomplete="off"><span class="key">せんはっぴゃくえん</span></td></tr><tr><td class="n">10</td><td class="given">35,000円</td><td><input data-ans="[&quot;さんまんごせんえん&quot;]" autocomplete="off"><span class="key">さんまんごせんえん</span></td></tr></tbody></table><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div>
+</div></section>
+<section id="s2" class="p2"><div class="hd">Phần 2. Giờ và phút<span class="unit">Unit 4</span></div><div class="bd">
+<h3>2.1. Giờ: ～時（じ）</h3>
+<div class="tw"><table><thead><tr><th>Giờ</th><th>Cách đọc</th><th>Giờ</th><th>Cách đọc</th></tr></thead><tbody><tr><td>1時</td><td>いちじ</td><td>7時</td><td><b>しちじ</b> ⚠</td></tr><tr><td>2時</td><td>にじ</td><td>8時</td><td>はちじ</td></tr><tr><td>3時</td><td>さんじ</td><td>9時</td><td><b>くじ</b> ⚠</td></tr><tr><td>4時</td><td><b>よじ</b> ⚠</td><td>10時</td><td>じゅうじ</td></tr><tr><td>5時</td><td>ごじ</td><td>11時</td><td>じゅういちじ</td></tr><tr><td>6時</td><td>ろくじ</td><td>12時</td><td>じゅうにじ</td></tr></tbody></table></div>
+<div class="warn">⚠ 4時 = <b>よじ</b> (không nói よんじ)、7時 = <b>しちじ</b>、9時 = <b>くじ</b> (không nói きゅうじ).</div>
+<h3>2.2. Phút: ～分（ふん／ぷん）</h3>
+<div class="tw"><table><thead><tr><th>Phút</th><th>Cách đọc</th><th>Phút</th><th>Cách đọc</th></tr></thead><tbody><tr><td>1分</td><td>い<b>っぷん</b> ⚠</td><td>6分</td><td>ろ<b>っぷん</b> ⚠</td></tr><tr><td>2分</td><td>にふん</td><td>7分</td><td>ななふん</td></tr><tr><td>3分</td><td>さん<b>ぷん</b> ⚠</td><td>8分</td><td>は<b>っぷん</b> ⚠</td></tr><tr><td>4分</td><td>よん<b>ぷん</b> ⚠</td><td>9分</td><td>きゅうふん</td></tr><tr><td>5分</td><td>ごふん</td><td>10分</td><td>じゅ<b>っぷん</b> ⚠ (じっぷん)</td></tr></tbody></table></div>
+<p>Ghép lại: 15分 じゅうごふん、20分 にじゅっぷん、30分 さんじゅっぷん = <b>半（はん）</b>、45分 よんじゅうごふん.</p>
+<div class="tip">Cách nhớ: <b>1, 3, 4, 6, 8, 10</b> đọc là <b>ぷん</b>; 2, 5, 7, 9 đọc là ふん.<br>
+Sáng / chiều: <b>午前（ごぜん）</b>8時、<b>午後（ごご）</b>5時.<br>
+Khoảng: 9時<b>ごろ</b> (khoảng 9 giờ, thời điểm) ↔ 30分<b>ぐらい</b> (khoảng 30 phút, thời lượng).</div>
+<h3 class="ex-title">✏️ Bài tập 2a. Gõ cách đọc bằng hiragana</h3><div class="ex" id="ex2a"><table class="ext"><thead><tr><th>#</th><th>Giờ</th><th>Cách đọc</th></tr></thead><tbody><tr><td class="n">1</td><td class="given">4時</td><td><input data-ans="[&quot;よじ&quot;]" autocomplete="off"><span class="key">よじ</span></td></tr><tr><td class="n">2</td><td class="given">7時半</td><td><input data-ans="[&quot;しちじはん&quot;]" autocomplete="off"><span class="key">しちじはん</span></td></tr><tr><td class="n">3</td><td class="given">9時</td><td><input data-ans="[&quot;くじ&quot;]" autocomplete="off"><span class="key">くじ</span></td></tr><tr><td class="n">4</td><td class="given">8時10分</td><td><input data-ans="[&quot;はちじじゅっぷん&quot;, &quot;はちじじっぷん&quot;]" autocomplete="off"><span class="key">はちじじゅっぷん</span></td></tr><tr><td class="n">5</td><td class="given">6時15分</td><td><input data-ans="[&quot;ろくじじゅうごふん&quot;]" autocomplete="off"><span class="key">ろくじじゅうごふん</span></td></tr><tr><td class="n">6</td><td class="given">午後3時</td><td><input data-ans="[&quot;ごごさんじ&quot;]" autocomplete="off"><span class="key">ごごさんじ</span></td></tr><tr><td class="n">7</td><td class="given">1分</td><td><input data-ans="[&quot;いっぷん&quot;]" autocomplete="off"><span class="key">いっぷん</span></td></tr><tr><td class="n">8</td><td class="given">30分</td><td><input data-ans="[&quot;さんじゅっぷん&quot;, &quot;さんじっぷん&quot;]" autocomplete="off"><span class="key">さんじゅっぷん</span></td></tr></tbody></table><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div><h3 class="ex-title">✏️ Bài tập 2b. Bấm chọn đáp án đúng</h3><div class="ex" id="ex2b"><ol class="fill"><li>毎朝 7<ruby>時<rt>じ</rt></ruby> <span class="opts"><button class="opt" data-ok="1">ごろ</button><button class="opt" data-ok="0">ぐらい</button></span> 会社に 来ます。</li><li>うちから 会社まで 30分 <span class="opts"><button class="opt" data-ok="0">ごろ</button><button class="opt" data-ok="1">ぐらい</button></span> かかります。</li><li><ruby>会議<rt>かいぎ</rt></ruby>は 3<ruby>時<rt>じ</rt></ruby><span class="opts"><button class="opt" data-ok="1">から</button><button class="opt" data-ok="0">に</button></span> 4<ruby>時<rt>じ</rt></ruby>までです。</li><li>A「いま <ruby>何時<rt>なんじ</rt></ruby>ですか。」B「<span class="opts"><button class="opt" data-ok="1">くじ</button><button class="opt" data-ok="0">きゅうじ</button></span>です。」</li></ol><div class="btns"><button class="reset">Làm lại</button></div></div>
+</div></section>
+<section id="s3" class="p3"><div class="hd">Phần 3. Ngày, tháng, thứ<span class="unit">Unit 4–5</span></div><div class="bd">
+<h3>3.1. Tháng: ～月（がつ）</h3>
+<p>いちがつ、にがつ、さんがつ、<b>しがつ</b> ⚠、ごがつ、ろくがつ、<b>しちがつ</b> ⚠、はちがつ、<b>くがつ</b> ⚠、じゅうがつ、じゅういちがつ、じゅうにがつ.</p>
+<div class="warn">⚠ Tháng 4 = <b>しがつ</b>、tháng 7 = <b>しちがつ</b>、tháng 9 = <b>くがつ</b>.</div>
+<h3>3.2. Ngày: ～日</h3>
+<div class="tw"><table><thead><tr><th>Ngày</th><th>Cách đọc</th><th>Ngày</th><th>Cách đọc</th></tr></thead><tbody><tr><td>1日</td><td><b>ついたち</b> ⚠</td><td>6日</td><td><b>むいか</b> ⚠</td></tr><tr><td>2日</td><td><b>ふつか</b> ⚠</td><td>7日</td><td><b>なのか</b> ⚠</td></tr><tr><td>3日</td><td><b>みっか</b> ⚠</td><td>8日</td><td><b>ようか</b> ⚠</td></tr><tr><td>4日</td><td><b>よっか</b> ⚠</td><td>9日</td><td><b>ここのか</b> ⚠</td></tr><tr><td>5日</td><td><b>いつか</b> ⚠</td><td>10日</td><td><b>とおか</b> ⚠</td></tr><tr><td>14日</td><td>じゅう<b>よっか</b> ⚠</td><td>20日</td><td><b>はつか</b> ⚠</td></tr><tr><td>24日</td><td>にじゅう<b>よっか</b> ⚠</td><td>Ngày khác</td><td>số + にち: 11日 じゅういちにち、17日 じゅう<b>しち</b>にち、19日 じゅう<b>く</b>にち</td></tr></tbody></table></div>
+<div class="warn">⚠ Dễ nhầm: 4日 <b>よっか</b> ↔ 8日 <b>ようか</b>; 10日 <b>とおか</b> (trường âm お, không phải とうか).<br>
+⚠ 1日 đọc <b>ついたち</b> khi là “mùng 1”, đọc <b>いちにち</b> khi là “1 ngày”. 一日中 = <b>いちにちじゅう</b> (suốt cả ngày).</div>
+<h3>3.3. Thứ: ～曜日（ようび）</h3>
+<div class="tw"><table><thead><tr><th>Thứ 2</th><th>Thứ 3</th><th>Thứ 4</th><th>Thứ 5</th><th>Thứ 6</th><th>Thứ 7</th><th>Chủ nhật</th></tr></thead><tbody><tr><td>月曜日<br>げつようび</td><td>火曜日<br>かようび</td><td>水曜日<br>すいようび</td><td>木曜日<br>もくようび</td><td>金曜日<br>きんようび</td><td>土曜日<br>どようび</td><td>日曜日<br>にちようび</td></tr></tbody></table></div>
+<div class="tip">Hỏi: <ruby>何月<rt>なんがつ</rt></ruby><ruby>何日<rt>なんにち</rt></ruby>ですか。／<ruby>何曜日<rt>なんようび</rt></ruby>ですか。<br>
+Thứ tự nói: 12月25日（金）= じゅうにがつ にじゅうごにち きんようび.</div>
+<h3 class="ex-title">✏️ Bài tập 3. Gõ cách đọc bằng hiragana</h3><div class="ex" id="ex3"><table class="ext"><thead><tr><th>#</th><th>Ngày</th><th>Cách đọc</th></tr></thead><tbody><tr><td class="n">1</td><td class="given">4月</td><td><input data-ans="[&quot;しがつ&quot;]" autocomplete="off"><span class="key">しがつ</span></td></tr><tr><td class="n">2</td><td class="given">9月</td><td><input data-ans="[&quot;くがつ&quot;]" autocomplete="off"><span class="key">くがつ</span></td></tr><tr><td class="n">3</td><td class="given">1日（mùng 1）</td><td><input data-ans="[&quot;ついたち&quot;]" autocomplete="off"><span class="key">ついたち</span></td></tr><tr><td class="n">4</td><td class="given">4日</td><td><input data-ans="[&quot;よっか&quot;]" autocomplete="off"><span class="key">よっか</span></td></tr><tr><td class="n">5</td><td class="given">8日</td><td><input data-ans="[&quot;ようか&quot;]" autocomplete="off"><span class="key">ようか</span></td></tr><tr><td class="n">6</td><td class="given">10日</td><td><input data-ans="[&quot;とおか&quot;]" autocomplete="off"><span class="key">とおか</span></td></tr><tr><td class="n">7</td><td class="given">20日</td><td><input data-ans="[&quot;はつか&quot;]" autocomplete="off"><span class="key">はつか</span></td></tr><tr><td class="n">8</td><td class="given">7月14日</td><td><input data-ans="[&quot;しちがつじゅうよっか&quot;]" autocomplete="off"><span class="key">しちがつじゅうよっか</span></td></tr><tr><td class="n">9</td><td class="given">土曜日</td><td><input data-ans="[&quot;どようび&quot;]" autocomplete="off"><span class="key">どようび</span></td></tr><tr><td class="n">10</td><td class="given">一日中</td><td><input data-ans="[&quot;いちにちじゅう&quot;]" autocomplete="off"><span class="key">いちにちじゅう</span></td></tr></tbody></table><div class="btns"><button class="check">Kiểm tra</button><button class="show">Hiện đáp án</button><button class="reset">Làm lại</button></div></div>
+</div></section>
+<section id="s4" class="p4"><div class="hd">Phần 4. Đếm người, đồ vật, tuổi, số lần<span class="unit">Unit 2–6</span></div><div class="bd">
+<div class="tw"><table><thead><tr><th></th><th>人 (người)</th><th>つ (đồ vật chung)</th><th>本 (vật dài: bút, chai)</th><th><ruby>歳<rt>さい</rt></ruby> (tuổi)</th><th><ruby>回<rt>かい</rt></ruby> (lần)</th></tr></thead><tbody><tr><td>1</td><td><b>ひとり</b> ⚠</td><td>ひとつ</td><td>い<b>っぽん</b> ⚠</td><td>い<b>っさい</b></td><td>い<b>っかい</b></td></tr><tr><td>2</td><td><b>ふたり</b> ⚠</td><td>ふたつ</td><td>にほん</td><td>にさい</td><td>にかい</td></tr><tr><td>3</td><td>さんにん</td><td>みっつ</td><td>さん<b>ぼん</b> ⚠</td><td>さんさい</td><td>さんかい</td></tr><tr><td>4</td><td><b>よにん</b> ⚠</td><td>よっつ</td><td>よんほん</td><td>よんさい</td><td>よんかい</td></tr><tr><td>5</td><td>ごにん</td><td>いつつ</td><td>ごほん</td><td>ごさい</td><td>ごかい</td></tr><tr><td>6</td><td>ろくにん</td><td>むっつ</td><td>ろ<b>っぽん</b> ⚠</td><td>ろくさい</td><td>ろ<b>っかい</b></td></tr><tr><td>7</td><td>ななにん／しちにん</td><td>ななつ</td><td>ななほん</td><td>ななさい</td><td>ななかい</td></tr><tr><td>8</td><td>はちにん</td><td>やっつ</td><td>は<b>っぽん</b> ⚠</td><td>は<b>っさい</b></td><td>は<b>っかい</b></td></tr><tr><td>9</td><td>きゅうにん</td><td>ここのつ</td><td>きゅうほん</td><td>きゅうさい</td><td>きゅうかい</td></tr><tr><td>10</td><td>じゅうにん</td><td>とお</td><td>じゅ<b>っぽん</b> ⚠</td><td>じゅ<b>っさい</b></td><td>じゅ<b>っかい</b></td></tr><tr><td>?</td><td>なんにん</td><td>いくつ</td><td>なん<b>ぼん</b></td><td>なんさい／おいくつ</td><td>なんかい</td></tr></tbody></table></div>
+<div class="warn">⚠ 4 người = <b>よにん</b> (không nói よんにん／ようにん). 20 tuổi = <b>はたち</b>.<br>
+⚠ Vị trí số đếm: đứng <b>sau trợ từ</b>, ngay trước động từ: 社員が 501人 います。／ボールペンを 2本 ください。</div>
+<div class="tip">Tần suất: 1<ruby>週間<rt>しゅうかん</rt></ruby><b>に</b> 2<ruby>回<rt>かい</rt></ruby> (2 lần một tuần)、1日<b>に</b> 3回 (3 lần một ngày).</div>
+<h3 class="ex-title">✏️ Bài tập 4. Bấm chọn cách đọc đúng</h3><div class="ex" id="ex4"><ol class="fill"><li>わたしは きょうだいが 4人 います。→ <span class="opts"><button class="opt" data-ok="0">よんにん</button><button class="opt" data-ok="1">よにん</button><button class="opt" data-ok="0">ようにん</button></span></li><li>ボールペンが 3本 あります。→ <span class="opts"><button class="opt" data-ok="0">さんほん</button><button class="opt" data-ok="1">さんぼん</button><button class="opt" data-ok="0">さんぽん</button></span></li><li><ruby>会議室<rt>かいぎしつ</rt></ruby>に 社員が 2人 います。→ <span class="opts"><button class="opt" data-ok="1">ふたり</button><button class="opt" data-ok="0">ににん</button></span></li><li>ビールを 6本 <ruby>買<rt>か</rt></ruby>いました。→ <span class="opts"><button class="opt" data-ok="0">ろくほん</button><button class="opt" data-ok="1">ろっぽん</button><button class="opt" data-ok="0">ろくぼん</button></span></li><li>1<ruby>週間<rt>しゅうかん</rt></ruby>に 1回 ジムへ 行きます。→ <span class="opts"><button class="opt" data-ok="0">いちかい</button><button class="opt" data-ok="1">いっかい</button></span></li><li>りんごを 3つ ください。→ <span class="opts"><button class="opt" data-ok="0">さんつ</button><button class="opt" data-ok="1">みっつ</button></span></li></ol><div class="btns"><button class="reset">Làm lại</button></div></div>
+</div></section>
+<section id="s5" class="p5"><div class="hd">Phần 5. Từ chỉ thời gian<span class="unit">Unit 4</span></div><div class="bd">
+<div class="tw"><table><thead><tr><th></th><th>Trước</th><th>Hiện tại</th><th>Sau</th><th>Mỗi</th></tr></thead><tbody><tr><td><b>Ngày</b></td><td>きのう</td><td>きょう</td><td>あした</td><td><ruby>毎日<rt>まいにち</rt></ruby></td></tr><tr><td><b>Sáng</b></td><td></td><td>けさ</td><td></td><td><ruby>毎朝<rt>まいあさ</rt></ruby></td></tr><tr><td><b>Tuần</b></td><td><ruby>先週<rt>せんしゅう</rt></ruby></td><td><ruby>今週<rt>こんしゅう</rt></ruby></td><td><ruby>来週<rt>らいしゅう</rt></ruby></td><td><ruby>毎週<rt>まいしゅう</rt></ruby></td></tr><tr><td><b>Tháng</b></td><td><ruby>先月<rt>せんげつ</rt></ruby></td><td><ruby>今月<rt>こんげつ</rt></ruby></td><td><ruby>来月<rt>らいげつ</rt></ruby></td><td><ruby>毎月<rt>まいつき</rt></ruby></td></tr><tr><td><b>Năm</b></td><td><ruby>去年<rt>きょねん</rt></ruby></td><td><ruby>今年<rt>ことし</rt></ruby></td><td><ruby>来年<rt>らいねん</rt></ruby></td><td><ruby>毎年<rt>まいとし</rt></ruby></td></tr></tbody></table></div>
+<div class="warn">⚠ Các từ trong bảng này <b>không đi với に</b>: <s>あしたに</s> → あした 行きます、<s>毎日に</s> → 毎日 働きます.<br>
+Giờ, ngày, tháng, thứ có số thì <b>có に</b>: 7時に、25日に、日曜日に.</div>
+<h3 class="ex-title">✏️ Bài tập 5. Có に hay không?</h3><div class="ex" id="ex5"><ol class="fill"><li>毎朝 6<ruby>時<rt>じ</rt></ruby> <span class="opts"><button class="opt" data-ok="1">に</button><button class="opt" data-ok="0">（không có）</button></span> <ruby>起<rt>お</rt></ruby>きます。</li><li>あした <span class="opts"><button class="opt" data-ok="0">に</button><button class="opt" data-ok="1">（không có）</button></span> <ruby>工場<rt>こうじょう</rt></ruby>へ 行きます。</li><li>12月25日 <span class="opts"><button class="opt" data-ok="1">に</button><button class="opt" data-ok="0">（không có）</button></span> 日本へ 行きます。</li><li><ruby>先週<rt>せんしゅう</rt></ruby> <span class="opts"><button class="opt" data-ok="0">に</button><button class="opt" data-ok="1">（không có）</button></span> <ruby>残業<rt>ざんぎょう</rt></ruby>しました。</li></ol><div class="btns"><button class="reset">Làm lại</button></div></div>
+</div></section>
+
+</main>
+<footer>NiX Education · Tài liệu bổ trợ lớp NittoVN Basic</footer>
+<script>
+function norm(s){return s.replace(/[\s　。．.、,！!]/g,'').replace(/[（(][^）)]*[）)]/g,'').trim().toLowerCase();}
+document.querySelectorAll('.ex').forEach(function(ex){
+  var inputs=ex.querySelectorAll('input[data-ans]');
+  var btns=ex.querySelector('.btns');
+  var score=document.createElement('span');score.className='score';btns.appendChild(score);
+  function check(){
+    var ok=0,total=inputs.length;
+    inputs.forEach(function(inp){
+      var alts=JSON.parse(inp.dataset.ans).map(norm);
+      var v=norm(inp.value);
+      inp.classList.remove('ok','ng');
+      if(!v){return;}
+      if(alts.indexOf(v)>=0){inp.classList.add('ok');ok++;}else{inp.classList.add('ng');}
+    });
+    score.textContent='Đúng '+ok+'/'+total;
+  }
+  var c=ex.querySelector('.check'); if(c) c.onclick=check;
+  var s=ex.querySelector('.show'); if(s) s.onclick=function(){ex.classList.toggle('showkey');s.textContent=ex.classList.contains('showkey')?'Ẩn đáp án':'Hiện đáp án';};
+  ex.querySelector('.reset').onclick=function(){
+    inputs.forEach(function(i){i.value='';i.classList.remove('ok','ng');});
+    ex.querySelectorAll('.opt').forEach(function(o){o.classList.remove('ok','ng');o.disabled=false;});
+    ex.classList.remove('showkey'); if(s) s.textContent='Hiện đáp án'; score.textContent='';
+  };
+  inputs.forEach(function(inp){inp.addEventListener('keydown',function(e){if(e.key==='Enter'){check();}});});
+  ex.querySelectorAll('li').forEach(function(li){
+    var opts=li.querySelectorAll('.opt');
+    opts.forEach(function(o){o.onclick=function(){
+      if(o.dataset.ok==='1'){o.classList.add('ok');opts.forEach(function(x){x.disabled=true;});}
+      else{o.classList.add('ng');}
+      var all=ex.querySelectorAll('li'),done=0;
+      all.forEach(function(l){if(l.querySelector('.opt.ok'))done++;});
+      score.textContent='Đã đúng '+done+'/'+all.length;
+    };});
+  });
+});
+</script>
+</body>
+</html>
